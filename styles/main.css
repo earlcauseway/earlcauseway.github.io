@@ -11,6 +11,17 @@ body {
     background: var(--dark);
 }
 
+html {
+    overflow-x: clip;   /* clip on html, not body */
+    overflow-y: scroll;
+}
+
+@media (max-width: 700px) {
+    body {
+        overflow-x: clip;
+    }
+}
+
 a {
     color: #fff;
     text-decoration: none;
