@@ -1,0 +1,51 @@
+.newsList {
+    max-width: 50rem;
+    margin: 2rem auto 0;
+    padding: 0 var(--pad);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
+.newsCard {
+    display: flex;
+    gap: 1.2rem;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+    transition: background-color 0.15s;
+}
+.newsCard:hover {
+    background-color: #122e25;
+}
+
+.newsCard img {
+    width: 8rem;
+    height: 6rem;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.newsCard h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.2rem;
+}
+
+.newsCard time {
+    font-size: 0.8rem;
+    color: #8f9c95;
+}
+
+.newsCard p {
+    margin: 0.5rem 0 0;
+    font-size: 0.9rem;
+    color: #e3e9e5;
+}
+
+@media (max-width: 700px) {
+    .newsCard img {
+        width: 5rem;
+        height: 5rem;
+    }
+}
